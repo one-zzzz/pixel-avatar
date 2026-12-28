@@ -20,17 +20,10 @@ It warns you when part of the drawing would be cut off by a round frame.
 
 ## Install
 
-**Claude Code, as a plugin:**
+**Claude Code:** run this, then start a new session.
 
 ```
-/plugin marketplace add one-zzzz/claude-skills
-/plugin install pixel-avatar@one-zzzz-skills
-```
-
-**Claude Code, by hand:**
-
-```
-git clone https://github.com/one-zzzz/pixel-avatar ~/.claude/skills/pixel-avatar
+git clone https://github.com/one-zzzz/pixel-avatar "$HOME/.claude/skills/pixel-avatar"
 ```
 
 **Claude app:** download this repository as a zip and upload it where you manage your skills.
