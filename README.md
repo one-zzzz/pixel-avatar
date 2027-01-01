@@ -26,9 +26,16 @@ It warns you when part of the drawing would be cut off by a round frame.
 git clone https://github.com/one-zzzz/pixel-avatar "$HOME/.claude/skills/pixel-avatar"
 ```
 
-**Claude app:** download this repository as a zip and upload it where you manage your skills.
+**Claude app:** download [pixel-avatar.zip](https://github.com/one-zzzz/pixel-avatar/releases/latest/download/pixel-avatar.zip) and upload it where you manage your skills.
 
 It needs Python 3.10 or newer, and no other packages.
+
+## More skills
+
+- [tidy-folder](https://github.com/one-zzzz/tidy-folder): sort a messy folder, with a plan first and an undo
+- [repo-privacy-check](https://github.com/one-zzzz/repo-privacy-check): find leaked keys and emails in a git repository
+- [subtitle-fix](https://github.com/one-zzzz/subtitle-fix): fix late, drifting or broken .srt subtitles
+- [find-an-issue](https://github.com/one-zzzz/find-an-issue): find open source issues nobody has taken
 
 ## Tests
 
